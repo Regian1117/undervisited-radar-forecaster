@@ -1,0 +1,4 @@
+import math
+import os
+import json
+for f in os.listdir('/input'):s=[i.values()for i in json.load(open('/input/'+f))['games']];d=sorted(sum(e[-7:])/sum(e[:7])for*r,a,b,c,o,e in s if a>=25e3 and e[0]);d=math.log(d[len(d)//2]);r=sorted((27-480*((s:=sum((2*i+1-n)*e for i,e in enumerate(l)))+5.6+14*d)/(n**3-n+240)/(1+.67/(p:=(b/a+.01)*(c+.1))**.55)-(2.8-.3*(n<8))*(sum(l)+3*s/(n+1))/n-math.log(o*(14*p)**(n<2)),r[0])for*r,a,b,c,o,e in s if a<25e3 and d>-.12 and(t:=e[-o:])[0]<2e3 and all(e<4+3*i for i,e in zip(t,t[1:]))and(l:=[math.log(i+1)for i in t])and(n:=len(l)))[:10];json.dump([i for s,i in r if d>.1 or s<0],open('/output/'+f[:-2]+'out','w'))
